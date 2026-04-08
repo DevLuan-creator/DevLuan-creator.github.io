@@ -1,0 +1,20 @@
+<style>
+body {
+  margin: 0;
+}
+
+.crop {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.crop iframe {
+  position: absolute;
+  width: 120vw;
+  height: 120vh;
+  top: -200px;
+  left: -50px;
+}
+</style>
